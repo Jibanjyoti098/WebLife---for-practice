@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//    let arr =[1,2,3,4,5,6,7,8,9];
+      //sysntax for For Each Loop
+      //array-name.foreach((value,index,array)=>{})
+
+  //    arr.forEach((value,index,array) => {
+        // console.log(value+10);
+//Drawback of foreach it can't return anything.
+
+        // value*=10;
+        //console.log(value);
+        //   to change the array explicityly
+      //    arr[index]=value*10;
+    //  });
+// console.log("orignal-array",arr);
+
+
+
+
+// for map():- it return a new array.
+
+//     let arr =[1,2,3,4,5,6,7,8,9,10];
+    
+//    let res= arr.map((value,index,array)=>{
+//         // console.log( value*=3);
+//             return value*2;
+//       // it return the value as new array.
+//     }
+// );
+// console.log(res);
+
+
+//Filter
+
+//      let arr =[1,2,3,4,5,6,7,8,9,10];
+
+// let op = arr.filter((value,index,arr)=>value>5);
+// console.log(op);
+
+
+// let arr =[1,2,3,4,5,6,7,8,9,10];
+
+// let even =arr.filter((v,i,a)=>{
+//     return v%2==0;
+// });
+// console.log(even);
+
+
+
+// let odd =arr.filter((v,i,a)=>{
+//     return v%2!=0;
+// });
+// console.log(odd);
+
+
+ let arr =[1,2,3,4,5,6,7,8,9,10];
+
+// let even =arr.filter((v,i,a)=>{
+//      return v%2==0; });
+
+
+// let num =even.map((v,i,a)=>{
+//    return v*v;
+// });
+// console.log(num);
+
+let n= arr.filter((v,i,a)=>v%2==0 ).map(v=>v*v);
+
+// let num = even.map((v,i,a)=> v*v );
+
+console.log(n);
+
+
+
+
+</script>
+
+    
+</body>
+</html>

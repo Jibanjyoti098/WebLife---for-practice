@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+//    function add(a,b,c,...others){
+//     console.log(others);
+    
+//     return a+b+c;
+//    }
+
+// let result = add(2,3,4,5,6,7,8,9,10);
+// console.log(result);
+
+
+
+//ex-2
+// let arr = ["Dev","chandan","siddharth","Jiban","Rajesh","Rishi"];
+// let [first,second,...others]=arr;
+
+// console.log(first);
+// console.log(second);
+// console.log(others);
+
+// console.log(...arr);
+
+
+//spread
+
+// function print(a,b,c,d){
+//     console.log(a+b+c+d);
+// }
+
+// let arr=[1,2,3,4];
+// print(...arr);
+
+
+// let arr1=[1,2,3,4];
+// let arr2=[31,32,33];
+
+// let newArray = [...arr1,...arr2];
+
+// console.log(newArray);
+
+
+//rest with objects
+
+let Obj={
+    name:"Kisa",
+    age:44,
+    address:"Odisha"
+}
+
+let {address,...rest}=Obj;
+
+// console.log(Obj);
+//  console.log(rest);
+
+let NewObj={
+    ...Obj,
+    address:"Bhubaneswar"
+}
+
+ console.log(Obj);
+  console.log(NewObj);
+
+
+
+
+
+    </script>
+</body>
+</html>

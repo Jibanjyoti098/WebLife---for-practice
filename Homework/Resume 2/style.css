@@ -1,0 +1,26 @@
+img{
+    border: 2px dotted black;
+  width: 150px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+tr h3{
+  text-align: center;
+}
+
+
+.highlight{
+  color: yellow;
+  background-color: black;
+}
+
+b{
+  color: black;
+}
+
+h1{
+  text-align: center;
+  text-decoration: underline;
+}

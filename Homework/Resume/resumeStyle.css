@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #000;
+}
+
+.container {
+  width: 90%;
+  margin: 20px auto;
+  border: 2px solid #000;
+  padding: 20px;
+}
+
+.main-title {
+  text-align: center;
+  text-decoration: underline;
+}
+
+.sub-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.resume-grid {
+  display: flex;
+  gap: 30px;
+}
+
+.left-column {
+  width: 30%;
+}
+
+.right-column {
+  width: 70%;
+}
+
+img {
+    border: 2px dotted black;
+  width: 150px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+  box-shadow: 2px 2px 2px 2px  black;
+  
+}
+
+img:hover{
+    box-shadow: 4px 4px 4px 4px black;
+}
+
+.contact, .hobbies, .section {
+  margin-bottom: 20px;
+}
+
+.contact ul, .section ul, .hobbies ol {
+  margin-left: 20px;
+}
+
+.highlight {
+  color: yellow;
+  background-color: black;
+  padding: 2px 4px;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #000;
+}
+
+th, td {
+  padding: 8px;
+  text-align: center;
+}

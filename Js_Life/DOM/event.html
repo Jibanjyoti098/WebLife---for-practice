@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+      div{
+        height: 200px;
+        width: 200px;
+        border:2px solid;
+
+      }       
+    </style>
+</head>
+<body>
+    <!-- <div>
+    <h1>Hello It's me!!</h1>
+
+<input type="text" placeholder="Enter your name">
+    </div>
+
+    <script>
+        
+        let h1=document.querySelector('h1');
+        console.log(h1);
+
+        h1.addEventListener('click',function(){
+                 h1.style.color='red';
+        document.querySelector('div').style.backgroundColor ="green";
+            
+        }); 
+    //   let inp = document.querySelector('input');
+
+    //   inp.addEventListener('change',()=>{
+    //     alert("Are you sure ");
+    //   })    </script>
+-->
+
+
+<div>
+    <h1>Hello It's me!!</h1>
+<button>Are You Sure!!</button>
+
+
+</div>
+
+
+<script>
+  let btn = document.querySelector('button');
+  let div = document.querySelector('div');
+
+
+  btn.addEventListener('click',()=>{
+
+  div.innerHTML +='<h1>i am Dev</h1>';
+
+  })
+
+</script>
+
+
+
+
+
+
+
+
+</body>
+</html>
